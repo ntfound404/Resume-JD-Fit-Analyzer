@@ -22,8 +22,8 @@ export function InputPanel({
   const canAnalyze = resumeText.trim().length > 0 && jdText.trim().length > 0;
 
   return (
-    <section className="flex min-h-0 flex-col rounded-lg border border-slate-200 bg-white shadow-panel">
-      <div className="border-b border-slate-200 px-5 py-4">
+    <section className="flex min-h-0 flex-col rounded-xl border border-slate-200/90 bg-white shadow-panel ring-1 ring-slate-900/5">
+      <div className="border-b border-slate-200/90 px-5 py-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-sm font-semibold text-teal-700">Input Workspace</p>

@@ -8,7 +8,7 @@ export function ScoreGauge({ score, level }: ScoreGaugeProps) {
   const offset = circumference - (score / 100) * circumference;
 
   return (
-    <div className="flex items-center gap-5 rounded-lg border border-slate-200 bg-white p-5">
+    <div className="flex items-center gap-5 rounded-xl border border-slate-200/90 bg-white p-5 shadow-sm">
       <div className="relative h-32 w-32 shrink-0">
         <svg viewBox="0 0 128 128" className="h-32 w-32 rotate-[-90deg]">
           <circle
